@@ -5,6 +5,15 @@
 ; Skip the header
 skip 1
 
+; Swile has no export: the CSV is collected from the transaction list of its web
+; app, one row per transaction, in this format (header included):
+; - payee: shop, or name of the benefit credited
+; - amount: total in EUR, decimal point, negative for a payment
+; - date: YYYY-MM-DD
+; - trAmount, cbAmount: meal-voucher and card shares of the amount, same sign;
+;   both empty when the payment isn't split
+; - uniqueId: payee|date|amount|suffix, where the suffix is only there to tell
+;   identical transactions apart
 ; Re-assign a name to each CSV column (input)
 ; date is a formal hledger field name so column #1 will be used implicitely as the transaction date w/o the need for a 'date' command
 fields payee, amount, date, trAmount, cbAmount, uniqueId
