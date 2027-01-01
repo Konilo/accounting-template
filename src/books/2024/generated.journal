@@ -2,8 +2,8 @@
 ; Do not edit: fix the rules (src/books/rules) and rebuild.
 
 ; ==== bank_a__checking.rules
-;      Bank A/CSV History/Checking/bank_a_checking_2024.csv
-;      Bank A/CSV History/Checking/bank_a_checking_2025.csv
+;      Bank A/Transaction history/bank_a__checking__2024.csv
+;      Bank A/Transaction history/bank_a__checking__2025.csv
 
 2024-01-02 PRLV SEPA LANDLORD SCI | LOYER | Logement - maison | Loyers et traites | Prelevement
     assets:bank-a:checking-bank-a               -800.00 EUR
@@ -479,7 +479,7 @@
     assets:in-transit                           1150.00 EUR
 
 ; ==== bank_a__savings_1.rules
-;      Bank A/CSV History/Savings 1/bank_a_savings_1_01-01-2024_31-12-2025.csv
+;      Bank A/Transaction history/bank_a__savings_1__2024_2025.csv
 
 2024-01-15 (2400159IN0000001) VIREMENT VERS LIVRET A |  | Transaction exclue | Virement interne | Virement
     assets:bank-a:savings-1-bank-a               300.00 EUR
@@ -534,7 +534,7 @@
     revenues:interest:savings-1-bank-a          -112.85 EUR
 
 ; ==== swile__meal_vouchers.rules
-;      Swile/swile-data-2025-12-31.csv
+;      Swile/Transaction history/swile__employer_a_meal_vouchers__2024_2025.csv
 
 2024-01-01 (Meal vouchers credit|2024-01-01|110|:r1:) Meal vouchers credit (110 total,  meal vouchers,  card)
     assets:swile:meal-vouchers                   110 EUR
@@ -777,7 +777,7 @@
     expenses:essential:food                       25 EUR
 
 ; ==== bank_b__checking.rules
-;      Bank B/CSV History/Checking/bank_b_checking_01_06_2024_au_31_12_2025.csv
+;      Bank B/Transaction history/bank_b__checking__2024_2025.csv
 
 2024-07-01 VIR INST M JOHN DOE
     assets:bank-b:checking-bank-b               1200 EUR
@@ -792,7 +792,7 @@
     assets:in-transit                          -1150 EUR
 
 ; ==== bank_b__investment_securities.rules
-;      Bank B/CSV History/Investment/bank_b_investment_securities_01_06_2024_au_31_12_2025.csv
+;      Bank B/Transaction history/bank_b__investment_securities__2024_2025.csv
 
 2024-07-15 Amundi MSCI World Swap - UCITS ETF - EUR ACC  ; ticker: CW8
     assets:bank-b:investment-bank-b:CW8            2.0 "CW8" @ 527.99 EUR
@@ -805,7 +805,7 @@
     assets:bank-b:investment-bank-b:especes    -1143.18 EUR
 
 ; ==== bank_b__investment_cash.rules
-;      Bank B/CSV History/Investment/bank_b_investment_cash_01_06_2024_au_31_12_2025.csv
+;      Bank B/Transaction history/bank_b__investment_cash__2024_2025.csv
 
 2024-07-02 versement
     assets:bank-b:investment-bank-b:especes     1200 EUR
@@ -816,7 +816,7 @@
     assets:in-transit                          -1150 EUR
 
 ; ==== broker_a__trades.rules
-;      Broker A/Trade History/broker_a_trades_2024.csv
+;      Broker A/Transaction history/broker_a__trades__2024.csv
 
 2024-04-03 BUY BTCUSDT  ; fee: 0.0000016BTC
     assets:broker-a:BTC                            0.0016 BTC @@ 105.568000 USDC
@@ -824,7 +824,7 @@
     assets:broker-a:USDC                        -105.568000 USDC
 
 ; ==== broker_b__trades.rules
-;      Broker B/Trade History/broker-b-trades-2025-12-31.csv
+;      Broker B/Transaction history/broker_b__trades__2024_2025.csv
 
 2024-02-01 deposit EUR
     assets:broker-b:especes                       50.00 EUR
@@ -835,14 +835,14 @@
     assets:broker-b:especes                      -50.00 EUR
 
 ; ==== broker_c__trades.rules
-;      Broker C/Trade History/broker-c-trades-2024-05-01-2025-12-31.csv
+;      Broker C/Transaction history/broker_c__trades__2024_2025.csv
 
 2024-05-03 buy BTC/EUR  ; fee: 0.79895 EUR
     assets:broker-c:BTC                            0.00362500 BTC @@ 199.73750 EUR
     assets:broker-c:especes                     -199.73750 EUR
 
 ; ==== broker_c__ledgers.rules
-;      Broker C/Ledgers/broker-c-ledgers-2024-05-01-2025-12-31.csv
+;      Broker C/Transaction history/broker_c__ledgers__2024_2025.csv
 
 2024-05-03 (FAAAAAA-AAAAAAAAAAAAAAAAAAAAAAAAAA) deposit EUR
     assets:broker-c:especes                      200.0000 EUR

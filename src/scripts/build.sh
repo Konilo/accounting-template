@@ -18,16 +18,16 @@ out="$root/src/books/$year/generated.journal"
 
 # One source per line: rules file | CSV glob (relative to src/input_data).
 sources=(
-    "bank_a__checking.rules|Bank A/CSV History/Checking/bank_a_checking_*.csv"
-    "bank_a__savings_1.rules|Bank A/CSV History/Savings 1/bank_a_savings_1_*.csv"
-    "swile__meal_vouchers.rules|Swile/swile-data-*.csv"
-    "bank_b__checking.rules|Bank B/CSV History/Checking/bank_b_checking_*.csv"
-    "bank_b__investment_securities.rules|Bank B/CSV History/Investment/bank_b_investment_securities_*.csv"
-    "bank_b__investment_cash.rules|Bank B/CSV History/Investment/bank_b_investment_cash_*.csv"
-    "broker_a__trades.rules|Broker A/Trade History/broker_a_trades_*.csv"
-    "broker_b__trades.rules|Broker B/Trade History/broker-b-trades-*.csv"
-    "broker_c__trades.rules|Broker C/Trade History/broker-c-trades-*.csv"
-    "broker_c__ledgers.rules|Broker C/Ledgers/broker-c-ledgers-*.csv"
+    "bank_a__checking.rules|Bank A/Transaction history/bank_a__checking__*.csv"
+    "bank_a__savings_1.rules|Bank A/Transaction history/bank_a__savings_1__*.csv"
+    "swile__meal_vouchers.rules|Swile/Transaction history/swile__employer_a_meal_vouchers__*.csv"
+    "bank_b__checking.rules|Bank B/Transaction history/bank_b__checking__*.csv"
+    "bank_b__investment_securities.rules|Bank B/Transaction history/bank_b__investment_securities__*.csv"
+    "bank_b__investment_cash.rules|Bank B/Transaction history/bank_b__investment_cash__*.csv"
+    "broker_a__trades.rules|Broker A/Transaction history/broker_a__trades__*.csv"
+    "broker_b__trades.rules|Broker B/Transaction history/broker_b__trades__*.csv"
+    "broker_c__trades.rules|Broker C/Transaction history/broker_c__trades__*.csv"
+    "broker_c__ledgers.rules|Broker C/Transaction history/broker_c__ledgers__*.csv"
 )
 
 [ -d "$root/src/books/$year" ] || {

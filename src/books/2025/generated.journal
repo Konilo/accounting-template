@@ -2,8 +2,8 @@
 ; Do not edit: fix the rules (src/books/rules) and rebuild.
 
 ; ==== bank_a__checking.rules
-;      Bank A/CSV History/Checking/bank_a_checking_2024.csv
-;      Bank A/CSV History/Checking/bank_a_checking_2025.csv
+;      Bank A/Transaction history/bank_a__checking__2024.csv
+;      Bank A/Transaction history/bank_a__checking__2025.csv
 
 2025-01-02 PRLV SEPA LANDLORD SCI | LOYER | Logement - maison | Loyers et traites | Prelevement
     assets:bank-a:checking-bank-a               -800.00 EUR
@@ -415,7 +415,7 @@
     revenues:wages:employer-a:salary           -2500.00 EUR
 
 ; ==== bank_a__savings_1.rules
-;      Bank A/CSV History/Savings 1/bank_a_savings_1_01-01-2024_31-12-2025.csv
+;      Bank A/Transaction history/bank_a__savings_1__2024_2025.csv
 
 2025-01-06 VIREMENT INTERNE | CLOTURE LIVRET JEUNE | Transaction exclue | Virement interne | Virement
     assets:bank-a:savings-1-bank-a              1425.00 EUR
@@ -478,7 +478,7 @@
     revenues:interest:savings-1-bank-a          -131.07 EUR
 
 ; ==== swile__meal_vouchers.rules
-;      Swile/swile-data-2025-12-31.csv
+;      Swile/Transaction history/swile__employer_a_meal_vouchers__2024_2025.csv
 
 2025-01-01 (Meal vouchers credit|2025-01-01|110|:r3d:) Meal vouchers credit (110 total,  meal vouchers,  card)
     assets:swile:meal-vouchers                   110 EUR
@@ -721,7 +721,7 @@
     expenses:essential:food                       25 EUR
 
 ; ==== bank_b__checking.rules
-;      Bank B/CSV History/Checking/bank_b_checking_01_06_2024_au_31_12_2025.csv
+;      Bank B/Transaction history/bank_b__checking__2024_2025.csv
 
 2025-01-02 VIR S/ PEA 0000000000000001
     assets:bank-b:checking-bank-b              -1150 EUR
@@ -740,7 +740,7 @@
     assets:in-transit                           1000 EUR
 
 ; ==== bank_b__investment_securities.rules
-;      Bank B/CSV History/Investment/bank_b_investment_securities_01_06_2024_au_31_12_2025.csv
+;      Bank B/Transaction history/bank_b__investment_securities__2024_2025.csv
 
 2025-09-29 Amundi MSCI World Swap - UCITS ETF - EUR ACC  ; ticker: CW8
     assets:bank-b:investment-bank-b:especes     2338.27 EUR
@@ -758,14 +758,14 @@
     assets:bank-b:investment-bank-b:especes     -322.60 EUR
 
 ; ==== bank_b__investment_cash.rules
-;      Bank B/CSV History/Investment/bank_b_investment_cash_01_06_2024_au_31_12_2025.csv
+;      Bank B/Transaction history/bank_b__investment_cash__2024_2025.csv
 
 2025-03-04 versement
     assets:bank-b:investment-bank-b:especes     1000 EUR
     assets:in-transit                          -1000 EUR
 
 ; ==== broker_b__trades.rules
-;      Broker B/Trade History/broker-b-trades-2025-12-31.csv
+;      Broker B/Transaction history/broker_b__trades__2024_2025.csv
 
 2025-03-04 deposit EUR
     assets:broker-b:especes                       60.00 EUR

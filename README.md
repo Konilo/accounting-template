@@ -8,7 +8,7 @@ This is a sanitized copy of my actual personal accounting repo. The banks, broke
 
 ## Architecture
 
-1. The source of truth for the transactions is `src/input_data/`, which contains the transaction history (as CSVs) and the account statements (as PDFs, not included in this template) of all my accounts. The CSVs are kept as exported, never edited.
+1. The source of truth for the transactions is `src/input_data/`, which contains the transaction history (as CSVs) and the account statements (as PDFs, not included in this template) of all my accounts. The CSVs are kept as exported, never edited. Only their names are changed, to `<institution>__<account>__<years>.csv`, with `_` for spaces (e.g., `bank_b__investment_cash__2024_2025.csv`).
 2. The books are yearly and frozen: each year has its own folder in `src/books/` (e.g. `src/books/2025/`), built once from that year's CSVs and committed. A closed year is only rebuilt on purpose, to apply a retroactive fix, and the git diff is reviewed. Each yearly book (`YYYY/YYYY.journal`) includes:
    - `../common.journal`: the declaration of every account (with its type and a description) and commodity. The books are checked in [strict mode](https://hledger.org/hledger.html#strict-mode), so a typo in a rule or an uncategorised transaction fails loudly instead of creating a new account.
    - `../prices/YYYY/*.prices`: the daily closing prices of the commodities held that year (e.g., CW8/EUR), fetched once with [pricehist](https://pypi.org/project/pricehist/) (`src/scripts/prices.sh`).
