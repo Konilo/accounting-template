@@ -1,8 +1,8 @@
 FROM mcr.microsoft.com/devcontainers/base:jammy
 
 # Also used by the CI
-ARG HLEDGER_VERSION=1.99.5
-ARG JUST_VERSION=1.58.0
+ARG HLEDGER_VERSION=2.0.4
+ARG JUST_VERSION=1.60.0
 
 RUN curl -sL https://github.com/hledgerorg/hledger/releases/download/${HLEDGER_VERSION}/hledger-linux-x64.tar.gz \
     | tar -xzv -f- -C/usr/local/bin hledger hledger-ui hledger-web
@@ -29,7 +29,7 @@ RUN curl -LsSf https://astral.sh/uv/install.sh \
 # Paisa and its dependencies (webkit2gtk for GUI)
 RUN apt update \
     && apt install -y libwebkit2gtk-4.0-37 \
-    && wget https://github.com/ananthakumaran/paisa/releases/download/v0.7.6/paisa-app-linux-amd64.deb \
+    && wget https://github.com/ananthakumaran/paisa/releases/download/v0.8.2/paisa-app-linux-amd64.deb \
     && apt install -y ./paisa-app-linux-amd64.deb \
     && rm paisa-app-linux-amd64.deb
 
