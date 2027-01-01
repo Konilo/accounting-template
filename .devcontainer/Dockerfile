@@ -26,12 +26,9 @@ RUN curl -LsSf https://astral.sh/uv/install.sh \
     | env UV_INSTALL_DIR="/usr/local/bin/" \
     sh
 
-# Paisa and its dependencies (webkit2gtk for GUI)
-RUN apt update \
-    && apt install -y libwebkit2gtk-4.0-37 \
-    && wget https://github.com/ananthakumaran/paisa/releases/download/v0.8.2/paisa-app-linux-amd64.deb \
-    && apt install -y ./paisa-app-linux-amd64.deb \
-    && rm paisa-app-linux-amd64.deb
+# Paisa (the CLI, which serves the dashboard to the browser)
+RUN curl -fsSL -o /usr/local/bin/paisa https://github.com/ananthakumaran/paisa/releases/download/v0.8.2/paisa-cli-linux-amd64 \
+    && chmod +x /usr/local/bin/paisa
 
 # libxml2 libxslt required for the pricehist py lib
 # https://lxml.de/installation.html

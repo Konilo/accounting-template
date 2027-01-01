@@ -119,6 +119,6 @@ roi:
         hledger -f {{ all }} roi -Y --inv "$inv not:tag:clopen" --pnl 'revenues:(interest|capital-gains)' --value=then,EUR --pretty
     done
 
-# Open the Paisa dashboard
+# Serve the Paisa dashboard on http://localhost:7500 (Ctrl+C to stop)
 paisa:
-    cd src/paisa && Paisa
+    cd src/paisa && paisa serve

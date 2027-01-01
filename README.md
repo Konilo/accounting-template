@@ -61,7 +61,7 @@ just is
 
 Or any `hledger` command on all the years (`-f src/books/all.journal`, adding `not:tag:clopen`) or on a single year (`-f src/books/2025/2025.journal`).
 
-To spin up the Paisa dashboard, run this:
+To serve the Paisa dashboard on <http://localhost:7500>, run this (VS Code forwards the port and opens the browser):
 
 ```sh
 just paisa
