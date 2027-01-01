@@ -61,10 +61,10 @@ if
 %payee Franprix
 %payee Elodis Sas
 %payee Sarl Yacine
-	account2 expenses:essential:food:groceries
+%payee Picard
+	account2 expenses:essential:food
 
 if
-%payee Picard
 %payee Nunzio
 %payee Delices Du R D V
 %payee Delices Du R
@@ -72,7 +72,7 @@ if
 %payee Landemaine Croz
 %payee Sc Maison Bersia
 %payee Trib S Boutique
-	account2 expenses:essential:food:other
+	account2 expenses:discretionary:food
 
 if
 %payee Stecroixdelabr
@@ -180,4 +180,4 @@ if
 %payee Eva S Kitchen
 %payee S P I
 %payee Le Lotus Imperia
-	account2 expenses:essential:food:restaurant
+	account2 expenses:discretionary:food

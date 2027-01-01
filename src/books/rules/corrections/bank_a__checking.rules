@@ -22,3 +22,9 @@ if
 && %libelle-simpl ^BOOKSHOP$
 	account2 expenses:discretionary:presents-given
 	comment a book given as a present
+
+; ==== Professional expenses advanced, reimbursed by employer A
+; One rule per payment, with the expense claim that covers it in the comment
+if %libelle ^CB LE BISTROT FACT 211025$
+	account2 expenses:professional
+	comment team lunch, part of the 67.30 expense claim of 2025-10-28
