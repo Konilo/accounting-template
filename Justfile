@@ -121,4 +121,20 @@ roi:
 
 # Serve the Paisa dashboard on http://localhost:7500 (Ctrl+C to stop)
 paisa:
-    cd src/paisa && paisa serve
+    #!/usr/bin/env bash
+    set -euo pipefail
+    # Open the page once Paisa answers. VS Code's terminal sets $BROWSER to a
+    # command that opens the host's browser
+    if [ -n "${BROWSER:-}" ]; then
+        (
+            for _ in {1..150}; do
+                if curl -fs -o /dev/null http://localhost:7500; then
+                    "$BROWSER" http://localhost:7500
+                    break
+                fi
+                sleep 0.2
+            done
+        ) > /dev/null 2>&1 &
+    fi
+    cd src/paisa
+    exec paisa serve
