@@ -25,7 +25,7 @@ if
 && %libelle AMUNDI PEA MONDE \(MSCI World\) UCITS ETF - Acc EUR ACC
   account1 assets:bank-b:investment-bank-b:DCAM
   amount1 %quantite "DCAM" @ %prix_exe EUR
-  account2 expenses:essential:investment-bank-b-fees
+  account2 expenses:essential:investment-fees
   amount2 -%courtage EUR
   account3 assets:bank-b:investment-bank-b:especes
   amount3 %montant_net EUR
@@ -35,7 +35,7 @@ if
 && %libelle Amundi MSCI World Swap - UCITS ETF - EUR ACC
   account1 assets:bank-b:investment-bank-b:CW8
   amount1 %quantite "CW8" @ %prix_exe EUR
-  account2 expenses:essential:investment-bank-b-fees
+  account2 expenses:essential:investment-fees
   amount2 -%courtage EUR
   account3 assets:bank-b:investment-bank-b:especes
   amount3 %montant_net EUR
@@ -46,7 +46,7 @@ if
 && %libelle Amundi MSCI World Swap - UCITS ETF - EUR ACC
   account1 assets:bank-b:investment-bank-b:especes
   amount1 %montant_net EUR
-  account2 expenses:essential:investment-bank-b-fees
+  account2 expenses:essential:investment-fees
   amount2 -%courtage EUR
   account3 assets:bank-b:investment-bank-b:CW8
   amount3 -%quantite "CW8" @ %prix_exe EUR

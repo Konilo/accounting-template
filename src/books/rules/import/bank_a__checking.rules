@@ -52,13 +52,13 @@ if
 
 ; Alimentation
 if %sous-categ ^Hyper/supermarche$
-	account2 expenses:essential:food:groceries
+	account2 expenses:essential:food
 if %sous-categ ^Restaurant$
-	account2 expenses:essential:food:restaurant
+	account2 expenses:discretionary:food
 if %sous-categ ^Petit commercant$
-	account2 expenses:essential:food:other
+	account2 expenses:discretionary:food
 if %sous-categ ^Restauration rapide$
-	account2 expenses:essential:food:fast-food
+	account2 expenses:discretionary:food
 
 ; Revenus et rentrees d'argent
 if %sous-categ ^Remboursements de soins$
@@ -84,7 +84,7 @@ if
 if
 %libelle-simpl ^EMPLOYER A$
 && %infos-compl DoeJ-
-	account2 revenues:wages:employer-a:bank-wire
+	account2 revenues:wages:employer-a:salary
 
 ; Sante
 if %sous-categ ^Consultation medicale$
@@ -98,19 +98,19 @@ if %sous-categ ^Sport, Gym et Equipement$
 if %sous-categ ^Video, Musique et jeux$
 	account2 expenses:discretionary:digital-services
 if %sous-categ ^Loisirs et vacances - autre$
-	account2 expenses:discretionary:leasure
+	account2 expenses:discretionary:leisure
 if %sous-categ ^Expo, musee, cinema$
-	account2 expenses:discretionary:exhibitions-museum-cinema
+	account2 expenses:discretionary:leisure
 if %sous-categ ^Bar$
 	account2 expenses:discretionary:bar-coffee
 if %sous-categ ^Livres, Magazines$
-	account2 expenses:discretionary:books
+	account2 expenses:discretionary:leisure
 if %sous-categ ^Hotel$
-	account2 expenses:discretionary:hotel
+	account2 expenses:discretionary:travel
 
 ; Banque et assurances
 if %sous-categ ^Frais bancaires$
-	account2 expenses:essential:bank-charges
+	account2 expenses:essential:other
 ; Repayments of the student loan, matched on the creditor
 if
 %sous-categ ^Credit$
@@ -125,39 +125,39 @@ if %sous-categ ^Loyers et traites$
 if %sous-categ ^Energie eau, gaz, electricite, fioul$
 	account2 expenses:essential:electricity
 if %sous-categ ^Travaux - Entretien$
-	account2 expenses:essential:home-maintenance-supplies
+	account2 expenses:essential:home
 if %sous-categ ^Ameublement et appareil$
-	account2 expenses:essential:home-maintenance-supplies
+	account2 expenses:essential:home
 
 ; Transports
 if %sous-categ ^Transports en commun$
-	account2 expenses:essential:transport:public-transport
+	account2 expenses:essential:transport:daily
 if %sous-categ ^Assurance auto$
-	account2 expenses:essential:transport:car-insurance
+	account2 expenses:essential:transport:car
 if %sous-categ ^Trains, avions et ferrys$
-	account2 expenses:essential:transport:train-plane-ferry
+	account2 expenses:discretionary:travel
 if %sous-categ ^Carburant$
-	account2 expenses:essential:transport:fuel
+	account2 expenses:essential:transport:car
 if %sous-categ ^Velo$
-	account2 expenses:essential:transport:bike
+	account2 expenses:essential:transport:daily
 if %sous-categ ^Location de voiture et moto$
-	account2 expenses:essential:transport:vehicule-rent
+	account2 expenses:discretionary:travel
 if %sous-categ ^Peage et Stationnement$
-	account2 expenses:essential:transport:toll-parking
+	account2 expenses:essential:transport:car
 if %sous-categ ^Transports - autre$
-	account2 expenses:essential:transport:other
+	account2 expenses:discretionary:travel
 if %sous-categ ^Entretien de vehicule$
-	account2 expenses:essential:transport:maintenance
+	account2 expenses:essential:transport:car
 
 ; Shopping et services
 if %sous-categ ^Vetements et chaussures$
-	account2 expenses:discretionary:clothes
+	account2 expenses:discretionary:shopping
 if %sous-categ ^Cadeaux et dons$
 	account2 expenses:discretionary:presents-given
 if %sous-categ ^High-Tech/Electromenager$
-	account2 expenses:discretionary:appliances-electronics
+	account2 expenses:discretionary:shopping
 if %sous-categ ^Shopping et services - autre$
-	account2 expenses:discretionary:other
+	account2 expenses:discretionary:shopping
 ; Digital services, whatever the bank's sub-category: subscriptions (e.g.,
 ; Spotify) and pay-as-you-go (e.g., AWS). A new service needs a line here.
 if
@@ -165,13 +165,13 @@ if
 %libelle-simpl ^AWS EMEA$
 	account2 expenses:discretionary:digital-services
 if %sous-categ ^Papeterie et fournitures$
-	account2 expenses:discretionary:other
+	account2 expenses:discretionary:shopping
 if %sous-categ ^Pressing$
-	account2 expenses:discretionary:clothes
+	account2 expenses:discretionary:shopping
 if
 %sous-categ ^Hygiene$
 %sous-categ ^Coiffeurs et soins du corps$
-	account2 expenses:discretionary:cosmetics
+	account2 expenses:discretionary:shopping
 if %sous-categ ^Poste et colis$
 	account2 expenses:essential:other
 
@@ -183,7 +183,7 @@ if %sous-categ ^Impots sur le revenu$
 
 ; Education et famille
 if %sous-categ ^Scolarite et etudes$
-	account2 expenses:essential:school-tuition
+	account2 expenses:essential:other
 
 ; Epargne
 if %sous-categ ^Placement financier$

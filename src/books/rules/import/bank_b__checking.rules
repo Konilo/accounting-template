@@ -52,4 +52,4 @@ if
 
 ; Refunds of brokerage fees of the investment account
 if %libelle RBT
-	account2 expenses:essential:investment-bank-b-fees
+	account2 expenses:essential:investment-fees
