@@ -37,7 +37,3 @@ RUN apt update \
 # https://lxml.de/installation.html
 RUN apt update \
     && apt install -y libxml2-dev libxslt-dev
-
-# Owned by vscode: Docker copies this into the empty claude-config volume
-# on its first mount (otherwise root-owned, and Claude Code cannot log in)
-RUN mkdir -p /home/vscode/.claude && chown vscode:vscode /home/vscode/.claude

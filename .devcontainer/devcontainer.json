@@ -20,7 +20,6 @@
 				"ms-python.debugpy",
 				"ms-python.vscode-python-envs",
 				"charliermarsh.ruff",
-				"Anthropic.claude-code",
 				"skellock.just"
 			]
 		}
@@ -34,13 +33,7 @@
 		// 	"source": "C:/Users/your_username/Documents/Banking Data",
 		// 	"target": "${containerWorkspaceFolder}/src/input_data",
 		// 	"type": "bind"
-		// },
-		{
-			// Claude Code's config, conversations and memory survive rebuilds
-			"source": "claude-config",
-			"target": "/home/vscode/.claude",
-			"type": "volume"
-		}
+		// }
 	],
 	"postCreateCommand": "bash ./.devcontainer/postStartCommand.sh"
 	// Features to add to the dev container. More info: https://containers.dev/features.
