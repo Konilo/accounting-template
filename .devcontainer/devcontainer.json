@@ -30,7 +30,7 @@
 	"portsAttributes": {
 		"7500": {
 			"label": "Paisa",
-			"onAutoForward": "openBrowserOnce"
+			"onAutoForward": "silent"
 		}
 	},
 	"mounts": [
